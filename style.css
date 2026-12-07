@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.comic-container {
+    background-color: #222;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+}
+
+.comic {
+    display: flex;
+    position: absolute;
+    background-color: aqua;
+    width: 70%;
+    aspect-ratio: 16/9;
+    justify-self: center;
+    align-self: center;
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
+
+.comic img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.nextpage {
+    border: 4px solid white;
+    border-radius: 5px;
+    height: 30px;
+    width: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    background-color: none;
+    user-select: none;
+    margin: 8px;
+}
+
+.comicads {
+    background-color: red;
+    font-size: 50px;
+}
+
+#comicads1 {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100vw;
+    height: 10vh;
+}
+
+#comicads2 {
+    position: absolute;
+    left: 0;
+}
+
+#comicads3 {
+    position: absolute;
+    right: 0;
+}
+
+#comicads2, #comicads3 {
+    top: 10vh;
+    bottom: 55px;
+    width: 160px;
+    background-color: blue;
+}
+
+footer {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
