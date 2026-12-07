@@ -1,6 +1,7 @@
 * {
     margin: 0;
     padding: 0;
+    outline: none;
 }
 
 body {
@@ -43,7 +44,6 @@ header {
     border: black solid 2px;
     border-bottom-left-radius: 0px;
     border-top-left-radius: 0px;
-    outline: none;
 }
 
 .comic-container {
