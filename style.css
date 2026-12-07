@@ -3,6 +3,48 @@
     padding: 0;
 }
 
+body {
+    background-color: white;
+}
+
+header {
+    position: sticky;
+    display: grid;
+    background-color: #555;
+    height: 37px;
+    align-items: center;
+}
+
+.searchcontainer {
+    position: relative;
+}
+
+.searchbutton {
+    margin-right: -5px;
+    height: 20px;
+    width: 50px;
+    border-radius: 5px;
+    border: black solid 2px;
+    border-bottom-right-radius: 0px;
+    border-top-right-radius: 0px;
+    background-color: #540078;
+    color: #e1ff01;
+}
+
+.searchbutton:active {
+    background-color: #000;
+    color: #000;
+}
+
+.searchbar {
+    width: 175px;
+    height: 20px;
+    border-radius: 5px;
+    border: black solid 2px;
+    border-bottom-left-radius: 0px;
+    border-top-left-radius: 0px;
+}
+
 .comic-container {
     background-color: #222;
     font-family: Arial, sans-serif;
