@@ -1,5 +1,6 @@
 # Demons-n-S-IT-Web-Comic
 I wanted ad revenue for my webcomic so I made this
+https://jwrb24.github.io/Demons-n-S-IT-Web-Comic/
 
 © JWRB24 2026
 
